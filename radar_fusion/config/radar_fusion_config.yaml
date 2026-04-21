@@ -1,0 +1,37 @@
+RadarFusion:
+  sensor_id: 1
+
+  # ========== 速度阈值 ==========
+  # 低速阈值（km/h），低于此值视为低速目标
+  lowspeed_threshold: 5.0
+  # 低速目标融合时的时间戳距离阈值（m）
+  lowspeed_distance_threshold: 3.0
+  # 高速目标融合时的距离阈值（m）
+  highspeed_distance_threshold: 8.0
+  # 低速目标的速度门控阈值（m/s）
+  lowspeed_speed_threshold: 1.0
+  # 高速目标的速度门控阈值（m/s）
+  highspeed_speed_threshold: 2.0
+
+  # ========== 尺寸阈值 ==========
+  # 低速目标尺寸门控阈值（单位：m）
+  size_lowspeed_threshold: 0.5
+  lowspeed_size_length_threshold: 5.0
+  lowspeed_size_wideth_threshold: 2.0
+  lowspeed_size_height_threshold: 3.0
+  # 高速目标尺寸门控阈值（单位：m）
+  highspeed_size_length_threshold: 6.0
+  highspeed_size_wideth_threshold: 2.5
+  highspeed_size_height_threshold: 4.0
+
+  # ========== 匹配阈值 ==========
+  # 最小融合距离阈值（m），低于此值直接融合不进行速度门控
+  min_distance: 0.5
+  # 融合匹配时使用的基础距离阈值（m）
+  delta_distance: 10.0
+  # 融合匹配时使用的基础速度阈值（m/s）
+  delta_speed: 5.0
+  # 单雷达最大ID值（用于区分主/从雷达目标ID段）
+  single_radar_max_id: 64
+  # 匹配最小距离阈值（m），低于此值视为正常距离直接融合
+  match_min_distance_thresh: 1.5
